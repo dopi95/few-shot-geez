@@ -1,0 +1,5 @@
+system,setting,mean_acc,ci
+ProtoNet,5-way 1-shot,0.964356,0.003391
+ProtoNet,5-way 5-shot,0.990378,0.001770
+MAML,5-way 1-shot,0.419156,0.009910
+MAML,5-way 5-shot,0.476778,0.010554
